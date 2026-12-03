@@ -15,6 +15,6 @@ public class FindOptions
     /// <summary>
     /// Gets or sets a value indicating whether to match the whole word.
     /// </summary>
-    public bool WholeWord { get; set; } = false;
+    public bool WholeWord { get; set; }
 
 }
